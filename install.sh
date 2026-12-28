@@ -4,7 +4,7 @@
 # (snowflake, lake), ML_PYTHON (the Python uv uses), ML_SOURCE (a local folder, for CI and testing a
 # branch), ML_NO_MODIFY_PATH (leave the shell's PATH alone when installing uv).
 set -eu
-ML_VERSION="${ML_VERSION:-v0.4.2}"
+ML_VERSION="${ML_VERSION:-v0.5.0}"
 # GitHub, until metric-layer is ours on PyPI: before that, anyone could publish under the name there.
 ML_FROM="${ML_FROM:-git}"
 ML_PYTHON="${ML_PYTHON:-3.12}"
@@ -72,9 +72,7 @@ esac
 cat <<EOF
 
   Next:
-    ml setup my-project
-    cd my-project
-    ml build
-    ml dev        # http://localhost:4000
+    $ML demo --open         see it with sample data, in your browser
+    $ML init my-company     or start your own project
 
 EOF
